@@ -18,6 +18,10 @@
 - Red/green LEDs with 220 Ω resistors
 - Breadboard, jumper wires and camera cable
 
+## System flow
+
+![Raspberry Pi face-recognition system flow](./screenshots/system-flow.svg)
+
 ## Workflow
 
 1. Capture enrollment images with **image_capture.py**.
